@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IRON PULSE Fitness Studio – Transform your body, unleash your potential. Book classes in strength, HIIT, yoga, and cycling." />
+  <meta name="keywords" content="fitness studio, gym, HIIT, strength training, yoga, cycling, personal training" />
+  <meta name="author" content="IRON PULSE Fitness Studio" />
+  <meta property="og:title" content="IRON PULSE Fitness Studio" />
+  <meta property="og:description" content="Transform your body, unleash your potential. Book a class today." />
+  <meta property="og:type" content="website" />
+  <title>IRON PULSE | Fitness Studio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23111'/><text y='.9em' font-size='80' x='10'>⚡</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">IRON<span class="accent">PULSE</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn-nav">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Est. 2018 · Downtown Studio</div>
+      <h1 class="hero-title">
+        FORGE YOUR<br />
+        <span class="accent glow">STRENGTH.</span><br />
+        UNLEASH YOUR<br />
+        <span class="accent glow">POTENTIAL.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Elite training programs designed to push your limits, build real strength,
+        and transform your body from the inside out.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Book a Free Class</a>
+        <a href="#classes" class="btn btn-outline">Explore Classes</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">2,500+</span>
+          <span class="stat-label">Active Members</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Class Types</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">12</span>
+          <span class="stat-label">Expert Trainers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section class="classes" id="classes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">What We Offer</span>
+        <h2 class="section-title">OUR <span class="accent">CLASSES</span></h2>
+        <p class="section-subtitle">Every class is designed to challenge you, inspire you, and deliver real results.</p>
+      </div>
+      <div class="classes-grid">
+
+        <div class="class-card" data-aos="fade-up">
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="28" width="8" height="8" rx="2" fill="currentColor"/>
+              <rect x="52" y="28" width="8" height="8" rx="2" fill="currentColor"/>
+              <rect x="14" y="22" width="8" height="20" rx="2" fill="currentColor"/>
+              <rect x="42" y="22" width="8" height="20" rx="2" fill="currentColor"/>
+              <rect x="24" y="30" width="16" height="4" rx="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="class-info">
+            <h3>Power Lifting</h3>
+            <p>Master the fundamentals of strength training with personalized coaching and progressive overload protocols. Build raw, functional strength that lasts.</p>
+            <ul class="class-details">
+              <li><span class="detail-icon">⏱</span> 60 min</li>
+              <li><span class="detail-icon">🔥</span> All levels</li>
+              <li><span class="detail-icon">👥</span> Max 12 per class</li>
+            </ul>
+          </div>
+          <a href="#contact" class="class-cta">Reserve Spot <span>→</span></a>
+        </div>
+
+        <div class="class-card featured" data-aos="fade-up" data-delay="100">
+          <div class="class-badge">Most Popular</div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8 L38 24 L56 24 L42 34 L48 50 L32 40 L16 50 L22 34 L8 24 L26 24 Z" stroke="currentColor" stroke-width="3" fill="none"/>
+              <circle cx="32" cy="32" r="6" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="class-info">
+            <h3>HIIT Blast</h3>
+            <p>High-intensity interval training that torches calories and boosts your metabolism for up to 48 hours post-workout. Maximum results in minimum time.</p>
+            <ul class="class-details">
+              <li><span class="detail-icon">⏱</span> 45 min</li>
+              <li><span class="detail-icon">🔥</span> Intermediate+</li>
+              <li><span class="detail-icon">👥</span> Max 20 per class</li>
+            </ul>
+          </div>
+          <a href="#contact" class="class-cta">Reserve Spot <span>→</span></a>
+        </div>
+
+        <div class="class-card" data-aos="fade-up" data-delay="200">
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="16" r="6" stroke="currentColor" stroke-width="3"/>
+              <path d="M20 30 Q32 22 44 30" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M16 40 L32 32 L48 40" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M28 32 L24 52" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <path d="M36 32 L40 52" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="class-info">
+            <h3>Yoga Flow</h3>
+            <p>Restore balance, build flexibility, and strengthen your mind-body connection through expertly guided vinyasa flows. Perfect recovery complement.</p>
+            <ul class="class-details">
+              <li><span class="detail-icon">⏱</span> 75 min</li>
+              <li><span class="detail-icon">🔥</span> All levels</li>
+              <li><span class="detail-icon">👥</span> Max 15 per class</li>
+            </ul>
+          </div>
+          <a href="#contact" class="class-cta">Reserve Spot <span>→</span></a>
+        </div>
+
+        <div class="class-card" data-aos="fade-up" data-delay="300">
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="44" r="10" stroke="currentColor" stroke-width="3"/>
+              <circle cx="44" cy="44" r="10" stroke="currentColor" stroke-width="3"/>
+              <path d="M30 44 L38 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <path d="M32 20 L44 34" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <path d="M32 20 L20 34" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="32" cy="18" r="4" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="class-info">
+            <h3>Cycle Studio</h3>
+            <p>Immersive indoor cycling experience with pulsing music, dynamic lighting, and expert coaching. Burn up to 700 calories per session.</p>
+            <ul class="class-details">
+              <li><span class="detail-icon">⏱</span> 50 min</li>
+              <li><span class="detail-icon">🔥</span> Beginner friendly</li>
+              <li><span class="detail-icon">👥</span> Max 25 per class</li>
+            </ul>
+          </div>
+          <a href="#contact" class="class-cta">Reserve Spot <span>→</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="trainers" id="trainers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Meet the Team</span>
+        <h2 class="section-title">OUR <span class="accent">TRAINERS</span></h2>
+        <p class="section-subtitle">World-class coaches dedicated to your transformation journey.</p>
+      </div>
+      <div class="trainers-grid">
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <div class="trainer-img trainer-img-1">
+              <div class="trainer-initials">MR</div>
+            </div>
+            <div class="trainer-socials">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Marcus Rivera</h3>
+            <span class="trainer-role">Head Strength Coach</span>
+            <p>Former professional powerlifter with 10+ years of coaching experience. Certified NSCA-CSCS with specializations in athletic performance and body composition.</p>
+            <div class="trainer-certs">
+              <span>NSCA-CSCS</span>
+              <span>USAW-L2</span>
+              <span>Precision Nutrition</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card featured">
+          <div class="trainer-img-wrap">
+            <div class="trainer-img trainer-img-2">
+              <div class="trainer-initials">SJ</div>
+            </div>
+            <div class="trainer-socials">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Sofia Janssen</h3>
+            <span class="trainer-role">HIIT & Conditioning Lead</span>
+            <p>Elite CrossFit athlete turned coach with a passion for metabolic conditioning. Known for high-energy sessions that push you beyond your perceived limits.</p>
+            <div class="trainer-certs">
+              <span>CF-L3</span>
+              <span>ACSM-CPT</span>
+              <span>Kettlebell Master</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card">
+          <div class="trainer-img-wrap">
+            <div class="trainer-img trainer-img-3">
+              <div class="trainer-initials">DK</div>
+            </div>
+            <div class="trainer-socials">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Daisuke Kimura</h3>
+            <span class="trainer-role">Yoga & Mobility Specialist</span>
+            <p>200-hour RYT certified yoga instructor blending traditional Eastern practices with modern sports science. Specializes in functional mobility and injury prevention.</p>
+            <div class="trainer-certs">
+              <span>RYT-200</span>
+              <span>FRC Mobility</span>
+              <span>NASM-PES</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Membership Plans</span>
+        <h2 class="section-title">SIMPLE <span class="accent">PRICING</span></h2>
+        <p class="section-subtitle">No hidden fees. No long-term contracts. Just results.</p>
+      </div>
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+        <button class="toggle-switch" id="billingToggle" aria-label="Toggle billing period">
+          <span class="toggle-knob"></span>
+        </button>
+        <span class="toggle-label" id="annualLabel">Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Starter</h3>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="39" data-annual="31">39</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="pricing-desc">Perfect for beginners looking to build a consistent fitness habit.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> 4 classes per month</li>
+            <li class="included"><span class="check">✓</span> Access to all class types</li>
+            <li class="included"><span class="check">✓</span> Locker room access</li>
+            <li class="included"><span class="check">✓</span> IRON PULSE app access</li>
+            <li class="excluded"><span class="cross">✗</span> Personal training sessions</li>
+            <li class="excluded"><span class="cross">✗</span> Nutrition coaching</li>
+            <li class="excluded"><span class="cross">✗</span> Priority booking</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-full">Get Started</a>
+        </div>
+
+        <div class="pricing-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Performance</h3>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="79" data-annual="63">79</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="pricing-desc">The complete package for serious athletes and dedicated members.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> Unlimited classes</li>
+            <li class="included"><span class="check">✓</span> Access to all class types</li>
+            <li class="included"><span class="check">✓</span> Locker room access</li>
+            <li class="included"><span class="check">✓</span> IRON PULSE app access</li>
+            <li class="included"><span class="check">✓</span> 2 personal training sessions/mo</li>
+            <li class="included"><span class="check">✓</span> Nutrition coaching</li>
+            <li class="excluded"><span class="cross">✗</span> Priority booking</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary-full">Get Started</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Elite</h3>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price" data-monthly="149" data-annual="119">149</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="pricing-desc">VIP access for those who demand the absolute best in fitness.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="included"><span class="check">✓</span> Unlimited classes</li>
+            <li class="included"><span class="check">✓</span> Access to all class types</li>
+            <li class="included"><span class="check">✓</span> Locker room access</li>
+            <li class="included"><span class="check">✓</span> IRON PULSE app access</li>
+            <li class="included"><span class="check">✓</span> 4 personal training sessions/mo</li>
+            <li class="included"><span class="check">✓</span> Nutrition coaching</li>
+            <li class="included"><span class="check">✓</span> Priority booking</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-full">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Success Stories</span>
+        <h2 class="section-title">REAL <span class="accent">RESULTS</span></h2>
+        <p class="section-subtitle">Don't take our word for it. Hear from our members.</p>
+      </div>
+      <div class="carousel-wrapper">
+        <div class="carousel" id="carousel">
+          <div class="carousel-track" id="carouselTrack">
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 40 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 32V20C0 13.333 2.667 7.667 8 3L12 6C9.333 8.667 7.667 11.667 7 15H14V32H0ZM22 32V20C22 13.333 24.667 7.667 30 3L34 6C31.333 8.667 29.667 11.667 29 15H36V32H22Z"/>
+                </svg>
+              </div>
+              <p class="testimonial-text">IRON PULSE completely changed my life. In 6 months I went from barely being able to do a push-up to deadlifting 200 lbs. Marcus is an incredible coach who truly cares about every member's progress.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar av1">JL</div>
+                <div class="author-info">
+                  <strong>Jamie Lawson</strong>
+                  <span>Member for 18 months</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 40 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 32V20C0 13.333 2.667 7.667 8 3L12 6C9.333 8.667 7.667 11.667 7 15H14V32H0ZM22 32V20C22 13.333 24.667 7.667 30 3L34 6C31.333 8.667 29.667 11.667 29 15H36V32H22Z"/>
+                </svg>
+              </div>
+              <p class="testimonial-text">The HIIT Blast classes with Sofia are insane in the best possible way. I've tried many studios and nothing compares to the energy here. Lost 30 lbs in 4 months and I've never felt stronger.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar av2">RP</div>
+                <div class="author-info">
+                  <strong>Rachael Park</strong>
+                  <span>Member for 5 months</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 40 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 32V20C0 13.333 2.667 7.667 8 3L12 6C9.333 8.667 7.667 11.667 7 15H14V32H0ZM22 32V20C22 13.333 24.667 7.667 30 3L34 6C31.333 8.667 29.667 11.667 29 15H36V32H22Z"/>
+                </svg>
+              </div>
+              <p class="testimonial-text">As someone who was recovering from a back injury, I was nervous to start training again. Daisuke's yoga classes and the tailored mobility work gave me my life back. Genuinely transformative experience.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar av3">TW</div>
+                <div class="author-info">
+                  <strong>Thomas Wren</strong>
+                  <span>Member for 2 years</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 40 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 32V20C0 13.333 2.667 7.667 8 3L12 6C9.333 8.667 7.667 11.667 7 15H14V32H0ZM22 32V20C22 13.333 24.667 7.667 30 3L34 6C31.333 8.667 29.667 11.667 29 15H36V32H22Z"/>
+                </svg>
+              </div>
+              <p class="testimonial-text">The Cycle Studio sessions are my absolute favorite. The atmosphere, the music, the coaching – it's like nothing I've experienced anywhere else. I show up 4 times a week without fail. Worth every penny.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar av4">MC</div>
+                <div class="author-info">
+                  <strong>Maria Chen</strong>
+                  <span>Member for 1 year</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <svg viewBox="0 0 40 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0 32V20C0 13.333 2.667 7.667 8 3L12 6C9.333 8.667 7.667 11.667 7 15H14V32H0ZM22 32V20C22 13.333 24.667 7.667 30 3L34 6C31.333 8.667 29.667 11.667 29 15H36V32H22Z"/>
+                </svg>
+              </div>
+              <p class="testimonial-text">I signed up for the Performance plan and it's hands-down the best investment I've ever made. The nutrition coaching alongside the training completely changed my understanding of fitness. Amazing team.</p>
+              <div class="testimonial-author">
+                <div class="author-avatar av5">DM</div>
+                <div class="author-info">
+                  <strong>Derek Mills</strong>
+                  <span>Member for 8 months</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" id="prevBtn" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn next" id="nextBtn" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">BOOK YOUR <span class="accent">FREE CLASS</span></h2>
+          <p>Take the first step toward your transformation. Book a free trial class and experience IRON PULSE for yourself — no commitment required.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Location</strong>
+                <span>247 Iron Street, Downtown District<br/>New York, NY 10001</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">⏰</div>
+              <div>
+                <strong>Studio Hours</strong>
+                <span>Mon–Fri: 5:30 AM – 10:00 PM<br/>Sat–Sun: 7:00 AM – 8:00 PM</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <span>(212) 555-0182</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <span>hello@ironpulse.fit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(212) 555-0100" />
+            </div>
+            <div class="form-group">
+              <label for="classType">Interested Class</label>
+              <select id="classType" name="classType" required>
+                <option value="" disabled selected>Select a class...</option>
+                <option value="powerlifting">Power Lifting</option>
+                <option value="hiit">HIIT Blast</option>
+                <option value="yoga">Yoga Flow</option>
+                <option value="cycle">Cycle Studio</option>
+                <option value="unsure">Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message (optional)</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span class="btn-text">Book My Free Class</span>
+              <span class="btn-arrow">→</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <span>🎉</span>
+              <div>
+                <strong>You're booked in!</strong>
+                <p>We'll be in touch within 24 hours to confirm your free class.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">⚡</span>
+            <span class="logo-text">IRON<span class="accent">PULSE</span></span>
+          </a>
+          <p>Transform your body, forge your mindset, and unleash the athlete within you. IRON PULSE — where potential becomes reality.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Classes</h4>
+          <ul>
+            <li><a href="#classes">Power Lifting</a></li>
+            <li><a href="#classes">HIIT Blast</a></li>
+            <li><a href="#classes">Yoga Flow</a></li>
+            <li><a href="#classes">Cycle Studio</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 IRON PULSE Fitness Studio. All rights reserved.</p>
+        <p>Made with ⚡ in New York City</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
